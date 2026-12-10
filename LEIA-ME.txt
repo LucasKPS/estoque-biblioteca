@@ -1,0 +1,26 @@
+ACERVO — GERENCIADOR LOCAL DE BIBLIOTECA
+
+COMO ABRIR
+1. Extraia a pasta do sistema para a Área de Trabalho.
+2. Abra a pasta e dê dois cliques em index.html.
+3. Para uma experiência de aplicativo, use o Microsoft Edge ou Google Chrome e crie um atalho para esta página 
+pelo menu do navegador.
+
+ACESSO INICIAL
+Usuário: admin
+Senha: biblioteca123
+
+O QUE O SISTEMA FAZ
+- Mantém uma tela de login e um painel com o resumo do acervo.
+- Cadastra, pesquisa, edita e exclui clientes.
+- Registra CPF, telefone, e-mail, endereço, condição de estudante, instituição, matrícula e foto.
+- Cadastra, pesquisa, edita e exclui livros, com autores, descrição, preços inteiro e meia, prateleira e quantidade.
+- Registra aluguéis de livros para clientes cadastrados, com pagamento por Pix ou dinheiro e cálculo automático de troco.
+- Controla os exemplares alugados e disponíveis; permite registrar devoluções para liberar o livro novamente.
+- Armazena os cadastros e as fotos no navegador, neste dispositivo. Não precisa de internet ou servidor para usar.
+- Permite alterar o nome da biblioteca pelo botão com lápis ao lado do nome no topo.
+
+IMPORTANTE
+Os dados ficam salvos no navegador e no dispositivo em que foram cadastrados; não são sincronizados entre computadores. 
+Não limpe os dados do navegador se quiser preservar seus cadastros. O login inicial é simples e serve para separar a tela 
+de entrada, não para proteger informações contra alguém com acesso ao computador.

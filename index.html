@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f5f4">
+  <title>Acervo — Gestão de biblioteca</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <section class="login-screen" id="loginScreen">
+    <div class="login-card">
+      <a class="brand brand-login" href="#" aria-label="Acervo">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5zm0 0V21m4-14h8m-8 4h8"/></svg>
+        </span>
+        <span>acervo<span class="brand-period">.</span></span>
+      </a>
+      <p class="eyebrow">GESTÃO DE BIBLIOTECA</p>
+      <h1>Boas-vindas</h1>
+      <p class="login-description">Entre para organizar seu acervo e seus clientes.</p>
+      <form id="loginForm" class="login-form">
+        <label for="username">Usuário</label>
+        <input id="username" name="username" autocomplete="username" placeholder="Seu usuário" required>
+        <label for="password">Senha</label>
+        <input id="password" name="password" type="password" autocomplete="current-password" placeholder="Sua senha" required>
+        <p class="login-error" id="loginError" role="alert"></p>
+        <button class="button button-dark button-wide" type="submit">Entrar <span aria-hidden="true">→</span></button>
+      </form>
+      <p class="login-hint">Acesso inicial: <strong>admin</strong> / <strong>biblioteca123</strong></p>
+      <p class="local-note"><span class="status-dot"></span> Seus dados ficam salvos neste dispositivo</p>
+    </div>
+    <div class="login-decoration" aria-hidden="true">
+      <div class="decoration-book book-one"></div>
+      <div class="decoration-book book-two"></div>
+      <div class="decoration-book book-three"></div>
+      <div class="decoration-caption">Um espaço para<br>cuidar de boas histórias.</div>
+    </div>
+  </section>
+
+  <div class="app hidden" id="app">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" aria-label="Acervo - início" data-page-link="inicio">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v16H6.5A2.5 2.5 0 0 0 4 21.5zm0 0V21m4-14h8m-8 4h8"/></svg>
+        </span>
+        <span>acervo<span class="brand-period">.</span></span>
+      </a>
+      <div class="sidebar-label">MENU PRINCIPAL</div>
+      <nav class="navigation" aria-label="Menu principal">
+        <button class="nav-link active" data-page="inicio"><span class="nav-icon" data-icon="home"></span>Visão geral</button>
+        <button class="nav-link" data-page="clientes"><span class="nav-icon" data-icon="users"></span>Clientes</button>
+        <button class="nav-link" data-page="livros"><span class="nav-icon" data-icon="book"></span>Livros</button>
+        <button class="nav-link" data-page="alugueis"><span class="nav-icon" data-icon="book"></span>Alugar</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="sidebar-library">
+          <span class="library-icon" data-icon="library"></span>
+          <span><strong id="sidebarLibraryName">Minha biblioteca</strong><small>Biblioteca local</small></span>
+        </div>
+        <button class="nav-link logout-button" id="logoutButton"><span class="nav-icon" data-icon="logout"></span>Sair da conta</button>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Abrir menu"><span data-icon="menu"></span></button>
+        <div class="topbar-library">
+          <span class="topbar-library-icon" data-icon="library"></span>
+          <button class="library-name-button" id="editLibraryName" title="Alterar nome da biblioteca">Minha biblioteca <span aria-hidden="true">✎</span></button>
+        </div>
+        <div class="topbar-right">
+          <span class="local-badge"><span class="status-dot"></span> Modo local</span>
+          <span class="user-avatar">A</span>
+          <span class="user-name">Administrador</span>
+        </div>
+      </header>
+      <div class="page-content" id="pageContent"></div>
+    </main>
+  </div>
+
+  <div class="modal-backdrop hidden" id="modalBackdrop">
+    <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-header">
+        <div><p class="eyebrow" id="modalEyebrow">CADASTRO</p><h2 id="modalTitle"></h2></div>
+        <button class="icon-button" id="closeModal" aria-label="Fechar">×</button>
+      </div>
+      <div class="modal-content" id="modalContent"></div>
+    </section>
+  </div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
